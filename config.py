@@ -1,0 +1,5 @@
+NOMBRE_SERVIDOR = "JC_AES"
+REDES = "TikTok: @jc.aes.26 - Kick: JC_AES"
+MENSAJE_BIENVENIDA = "¡Bienvenido, {miembro}! Ponte cómodo, parcero"
+CANAL_BIENVENIDA = "general"
+CANAL_REGISTRO = "registro"
